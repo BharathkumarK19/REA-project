@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# REA project-specific exclusions
+PETPOOJA_INVESTIGATION.md
+*.png
+testing.py
